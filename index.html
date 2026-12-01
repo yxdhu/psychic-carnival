@@ -435,6 +435,7 @@ function dataCard(){
   h+=`<div class="hint">Your data lives on this phone only — save a backup file once a week. ${lb?"Last backup: "+lb+".":"No backup yet."}${backupDue()?' <b style="color:var(--bad)">Backup due.</b>':""}</div>`;
   h+='<div class="row2"><button class="pri" id="expf">Save backup file</button><button id="exp">Copy data (JSON)</button></div>';
   h+='<div class="hint" style="margin-top:6px">The file includes your plan and all photos. The copied text skips photos.</div>';
+  h+='<div class="hint" style="margin-top:6px"><b>Using the Odyssey habit tracker?</b> After your workout tap <b>Copy data (JSON)</b>, then open Odyssey → More → Settings → <b>Paste copied workouts</b>. It adds only the new workouts.</div>';
   h+='<div class="row2" style="margin-top:8px"><button id="impb">Import from file</button><button id="impp">Import pasted text</button></div>';
   h+='<input type="file" id="impf" accept=".json,application/json" hidden><textarea id="impt" rows="3" placeholder="Paste backup JSON here, then tap Import pasted text" style="margin-top:8px"></textarea></div>';
   return h;
