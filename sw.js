@@ -1,5 +1,5 @@
 // Offline support: always try the network first (so updates arrive), fall back to the saved copy.
-const C = "fitness-tracker-v6";
+const C = "fitness-tracker-v7";
 const ASSETS = ["./", "index.html", "icon.png"];
 
 self.addEventListener("install", e => {
